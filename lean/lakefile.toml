@@ -1,0 +1,5 @@
+name = "DiracConicalRatio"
+defaultTargets = ["DiracConicalRatio"]
+
+[[lean_lib]]
+name = "DiracConicalRatio"

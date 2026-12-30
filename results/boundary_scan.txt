@@ -1,0 +1,42 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Sharp Conical Lower Bound for the Fundamental Eigenvalue Ratio of One-Dimensional Lorentz-Scalar Confining Dirac Operators
+Date: 2026-12-29
+Status: PASS
+
+1. Hypotheses on Confining Convex Lorentz-Scalar Potentials S (Theorems 1 and 2):
+   - Finiteness everywhere on R, evenness S(-x) = S(x), convexity, S(0) = 0, S >= 0, and S non-constant:
+     Excludes hard-wall bag boundaries (infinite wall at |x| = L, where E_2/E_1 depends on boundary phase angle) and constant-mass Dirac operators S == m_0 (pure continuous spectrum (-inf, -|m_0|] U [|m_0|, +inf), no discrete eigenvalues).
+     Evenness + convexity + non-constancy + S(0) = 0 forces confinement on BOTH rays (S(x) >= c|x| on {|x| >= X_0}, lim_{|x|->inf} S(x) = +inf). Without two-ray confinement, a one-sided convex ramp S(x) = max(x, 0) vanishes on (-inf, 0]; taking a unit smooth bump \phi \in C_c^\infty((-2, -1)) and dilating u_L(x) = L^{-1/2} \phi(x/L) gives ||u_L||_2 = 1 and graph norm tending to 1, while (u_L, 0) converges weakly to 0 with Dirac residual ||H_D(S)(u_L, 0)||_2 = ||A u_L||_2 = ||\phi'||_2 / L -> 0, so 0 lies in the essential spectrum and A^{-1} is unbounded and non-compact.
+     Convexity + finiteness everywhere on R guarantees local Lipschitz regularity (one-sided derivatives S'_-(x) <= S'_+(x) exist everywhere, S' exists a.e.).
+   - Piecewise-linear / non-C^1 convex corner case:
+     Tested explicitly with S(x) = (|x| - 1)_+ = max(0, |x| - 1) (corner at |x| = 1) in code/cert_dirac_cone.c (ratio outward enclosure > 2.8228817911558 > C_Dirac.hi) and code/mpmath_crosscheck.py (matched independently via parabolic-cylinder boundary condition at x = 1).
+     All virial and Feynman-Hellmann steps hold using one-sided derivatives H_t^-(s_t) <= h_t <= H_t^+(s_t) without C^1 smoothness or derivative-growth assumptions.
+   - Evenness S(-x) = S(x):
+     Essential for the spinor reflection symmetry g(x) = +/- f(-x), which places the single node x_0 of f_2 strictly on (-inf, 0) and the single node b = -x_0 of g_2 strictly on (0, +inf), fixing the parity traces g_1(0) = +f_1(0) and g_2(0) = -f_2(0). Asymmetric convex scalar potentials are outside Theorem 1.
+   - Non-convex confining scalar potentials (e.g. S(x) = |x|^{1/2}, concave on (0, inf)):
+     Outside Theorem 1 because H(x) = S(x)/x + S'(x) is decreasing rather than nondecreasing a.e. on (0, inf), so the monotonicity step in the proof does not apply (no counterexample is claimed here).
+
+2. Compact Inverse, Zero-Mode Absence, and AA* Nodal Reduction Boundaries:
+   - Zero-mode exclusion: Kernel equations -f' + Sf = 0 and g' + Sg = 0 yield f(x) = f(0) exp(+int_0^x S) and g(x) = g(0) exp(-int_0^x S); under two-ray confinement int_0^x S -> +inf as x -> +inf and int_0^x S -> -inf as x -> -inf, so neither is in L^2(R) unless identically zero.
+   - Exponential / superexponential / fast-slope scalar growth (e.g. exponential S(x) = cosh(x) - 1, superexponential exp(x^2) - 1, or a piecewise-linear convex sequence whose slopes jump rapidly just after corners):
+     Explicit fast-slope construction: take S(x) = x on [0, 1], extend evenly, and put V(x) = int_0^x S(s) ds; recursively on [n, n+1] choose slope m_n > max(m_{n-1}, S(n)^2, exp(8 V(n) + 8 n^2)). This defines a finite, even, confining convex well. At x_n = n + m_n^{-1/2}, the integral increases by V(x_n) - V(n) = S(n) m_n^{-1/2} + 1/2 <= 3/2 while S(x_n) >= m_n^{1/2}. On a positive tail where f > 0, the Dirac equation g' = E f - S g >= -S g gives g(x) >= c exp(-V(x)), so S(x_n) g(x_n)^2 >= c^2 e^{-3} exp(-2 V(n)) m_n^{1/2} is unbounded as n -> inf despite the proved integrability of x^m S (f^2 + g^2).
+     Two-ray bound S(s) >= c|s| 1_{|s| >= X_0} gives int_y^x S(s) ds >= c(x-y)^2/4 - c X_0^2, ensuring boundedness and compactness of A^{-1} and (AA^*)^{-1} = (A^*)^{-1} A^{-1} via Schur test and off-square separation splitting (note A^{-1} itself is Volterra and not self-adjoint, whereas (AA^*)^{-1} = T^* T is compact self-adjoint positive).
+     On fast-slope convex wells, N = f^2 + g^2 <= C exp(-V(x)) (V(x) = int_{R_0}^x U) still holds, while U g^2 need not decay pointwise; integrating x^m U exp(-V) = -x^m (exp(-V))' by parts on [R_0, L] rigorously controls all polynomial moments of U N without pointwise decay of U N.
+   - Non-smooth corners in AA^* = -d^2/dx^2 + S^2 + S':
+     Formulated via the closed quadratic form ||A^* f||^2 on D(A^*) with C_c^\infty core, proving simplicity via the constant L^1 spinor determinant and nodal preservation via Dirichlet exhaustion [-L, L] with tail non-oscillation Re <u, A^* u> = int S|u|^2 > sqrt(B)||u||^2.
+
+3. Spinor Signs, Single-Crossing, and Virial-Homotopy Boundaries:
+   - Flat zero plateau at t = 0 (e.g. S(x) = (|x| - 1)_+ on [0, a_0] with plateau endpoint a_0 = 1, distinct from the negative node x_0 < 0 of f_2):
+     Using the left one-sided representative K_t^-(x) = U_t(x) + x U_{t,-}'(x) >= 0 everywhere on (0, inf) (so K_t(x) = U_t(x) + x U_t'(x) >= 0 a.e.) and strictly positive on (a_0, inf), the virial identity int_0^inf (U_t + x U_t') F_t dx = 0 forces a crossing s_t in (b_t, inf) strictly past the flat plateau, with H_t^-(s_t) > 0.
+   - Single-crossing count sc(F) = 1:
+     Wronskian monotonicity proves f_2/f_1 and g_2/g_1 are both strictly positive and strictly increasing on (b, inf), so their product crosses E_2/E_1 from below at most once on (b, inf), while F < 0 on [0, b]. Verified on an aligned uniform grid (N = 257) in code/mpmath_crosscheck.py for U(x) = 0.5|x| + x^2.
+   - Homotopy boundary t -> 0^+ and t -> +inf:
+     At t -> 0^+, operator-norm continuity of A_t^{-1} holds by compact truncation and uniform Gaussian domination. Differentiability for t > 0 uses Schur bounds on U_t(x) K_t(x, y) = -d_x K_t(x, y) and [Kat95] simple eigenvalue perturbation. At t -> +inf, unitary dilation x = y / sqrt(t) maps U_t(y/sqrt(t))/sqrt(t) -> |y| locally uniformly with cone-dominated Schur tails.
+   - Equality boundary S(x) = c|x| (c > 0):
+     Rescaling y = sqrt(c) x scales E_k(c|x|) = sqrt(c) E_k(|x|), leaving E_2/E_1 = C_Dirac invariant (Lean 4 dirac_scaling_invariance_ratio; verified numerically at c = 3 and c = 4). Conversely, H_t = const a.e. integrates (x S(x))' = 2 c x to S(x) = c x (Lean 4 dirac_cone_of_integrated_ode).
+
+4. Exact Constants, Dual-Compiler C99, and Lean 4 Boundaries:
+   - Parabolic-cylinder roots D_{E^2/2}(0) = +/- (E/sqrt(2)) D_{E^2/2 - 1}(0):
+     E_1(|x|) approx 0.8312151440410365, E_2(|x|) approx 1.7598698756345813, C_Dirac approx 2.1172254719503736.
+   - Dual-compiler C99 parity (GCC 15.2.0 & GCC 13.3.0, -O0 == -O2 == ASan+UBSan, zero detected FMA / hardware square-root / filtered x87 mnemonics, zero libm) and 6/6 sabotage rejections (with Test 6 isolating tail_s_ok) pass with all 4 benchmark wells strictly exceeding C_Dirac.
+   - Lean 4.36.0 standalone audit (30 declarations in AxiomsCheck.lean, 0 sorry, 0 native_decide, lake env leanchecker exit 0) passes.

@@ -1,0 +1,13 @@
+=== Certified Zero-libm Interval Enclosures: 1D Lorentz-Scalar Dirac Cone S(x)=|x| ===
+E_1(|x|) in [0x1.a995080731003p-1, 0x1.a995080731736p-1] [0.8312151440409, 0.8312151440412]
+E_2(|x|) in [0x1.c286d50904ccep+0, 0x1.c286d50916668p+0] [1.7598698756235, 1.7598698756396]
+C_Dirac  in [0x1.0f013e881d0ecp+1, 0x1.0f013e8827ee8p+1] [2.1172254719368, 2.1172254719567]
+S(x)=4|x| : E_1 in [0x1.a9950807312p+0, 0x1.a9950807315p+0], E_2 in [0x1.c286d509p+1, 0x1.c286d5092p+1], ratio in [0x1.0f013e881a422p+1, 0x1.0f013e882da08p+1] [SCALE OK]
+
+=== Certified Benchmark Convex Scalar Wells (Strict Inequality E_2/E_1 > C_Dirac) ===
+x^2 (quadratic)     : E_1 in [0x1.7fe0276e2f19ap-1, 0x1.7fe0276e2f333p-1], E_2 in [0x1.ed09352fac002p+0, 0x1.ed09352fb6668p+0], ratio in [0x1.48cc12b39a31dp+1, 0x1.48cc12b3a1375p+1] [2.5687278153385, 2.5687278153514] > C_Dirac.hi (margin_lo>=0.451502343381) [PASS]
+x^4 (quartic)       : E_1 in [0x1.6a0ebd2e1a68p-1, 0x1.6a0ebd2e1a766p-1], E_2 in [0x1.025b1806b2666p+1, 0x1.025b1806b2cp+1], ratio in [0x1.6d59eb984671dp+1, 0x1.6d59eb9846ff3p+1] [2.8543066495448, 2.8543066495459] > C_Dirac.hi (margin_lo>=0.737081177588) [PASS]
+|x| + x^2 (pert.)   : E_1 in [0x1.0f284d95a419ap+0, 0x1.0f284d95a429ap+0], E_2 in [0x1.3c14eb9b83p+1, 0x1.3c14eb9b83b33p+1], ratio in [0x1.2a69be7c3aef4p+1, 0x1.2a69be7c3baa1p+1] [2.3313520533173, 2.3313520533187] > C_Dirac.hi (margin_lo>=0.214126581360) [PASS]
+(|x| - 1)_+ (flat)  : E_1 in [0x1.a7695c4cf409ap-2, 0x1.a7695c4cf4201p-2], E_2 in [0x1.2acf6933a2b34p+0, 0x1.2acf6933a3ccdp+0], ratio in [0x1.695430c6be834p+1, 0x1.695430c6bfebp+1] [2.8228817911558, 2.8228817911585] > C_Dirac.hi (margin_lo>=0.705656319199) [PASS]
+
+ALL CERTIFICATIONS PASSED

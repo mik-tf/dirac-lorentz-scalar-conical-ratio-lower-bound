@@ -1,0 +1,9 @@
+
+=== Paired Sabotage Suite (6 Targets) ===
+  Test 1 (E_1(|x|) upper endpoint passed to lower barrier): CTRL=PASS SAB=REJECTED (OK)
+  Test 2 (E_2(|x|) lower endpoint passed to upper barrier): CTRL=PASS SAB=REJECTED (OK)
+  Test 3 (wrong parity +1 claimed as E_2(|x|) lower bound): CTRL=PASS SAB=REJECTED (OK)
+  Test 4 (false claim S(x)=x^2 ratio <= C_dirac.hi): CTRL=PASS SAB=REJECTED (OK)
+  Test 5 (false claim S(x)=(|x|-1)_+ ratio <= C_dirac.hi): CTRL=PASS SAB=REJECTED (OK)
+  Test 6 (truncated R_max=1.0 fails tail S(R)>E check, tail_s=0 f_pos=1 f_gt_g=1): CTRL=PASS SAB=REJECTED (OK)
+ALL 6/6 SABOTAGE TARGETS CLEANLY REJECTED [PASS]

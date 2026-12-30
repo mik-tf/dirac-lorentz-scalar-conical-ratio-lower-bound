@@ -1,0 +1,8 @@
+=== Compiler Info ===
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+cert_O0: insns=4904 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+cert_O2: insns=3038 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+-O0 == -O2 == ASan+UBSan SHA256: eeb9bde817115e86021d70c0dfa2e7c58f31aa26fc1829cb615c16c1eb63f3f6 == eeb9bde817115e86021d70c0dfa2e7c58f31aa26fc1829cb615c16c1eb63f3f6 == eeb9bde817115e86021d70c0dfa2e7c58f31aa26fc1829cb615c16c1eb63f3f6
+Sabotage: ALL 6/6 PASS
+Rational containment & Lean-sync checks: 6/6 quotients, 7/7 10^13 intervals, 4/4 10^12 margins PASS
+REPLAY OK

@@ -1,0 +1,4 @@
+COMPILER: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 and gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+CFLAGS: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin
+FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0 (cert_O0, cert_O2; insns=4572/3096 on GCC 15.2.0, insns=4904/3038 on GCC 13.3.0)
+PARITY_OK: -O0 == -O2 == ASan+UBSan byte-identical (6/6 paired sabotage PASS), SHA256 eeb9bde817115e86021d70c0dfa2e7c58f31aa26fc1829cb615c16c1eb63f3f6

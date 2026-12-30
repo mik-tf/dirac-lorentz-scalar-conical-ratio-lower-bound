@@ -1,0 +1,41 @@
+Lean source base commit: 8f7bab147fe219f1273a3b4d0c5af8b99310bde9
+Lean tree sha256 (all 9 tracked files): 3efbf1375062fa651553f234f539b9aa6cd41c7afa52cdcfa6dc8ad654ec4a2b
+Started UTC: 2026-12-29T16:51:04Z
+✔ [2/12] Built DiracConicalRatio.Basic (603ms)
+✔ [4/12] Built DiracConicalRatio.ConeAlgebra (982ms)
+✔ [6/12] Built DiracConicalRatio.IntervalAudit (1.2s)
+✔ [8/12] Built DiracConicalRatio.SpinorVirial (1.2s)
+✔ [10/12] Built DiracConicalRatio (218ms)
+Build completed successfully (12 jobs).
+'DiracConicalRatio.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.sq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.mul_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.inv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.div_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.pos_prod_strict_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_flux_neg_on_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_flux_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_flux_single_crossing_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_flux_single_crossing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_flux_single_crossing_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_virial_kernel_nonneg_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_virial_kernel_nonneg_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_virial_kernel_strict_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_virial_kernel_strict_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_virial_sign_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_virial_sign_strict_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_homotopy_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_homotopy_strict_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_cone_virial_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_cone_of_integrated_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_convex_slope_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_scaling_invariance_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_wronskian_s_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_virial_p_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.interval_div_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.ratio_strict_gt_of_enclosures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiracConicalRatio.dirac_cone_above_two' does not depend on any axioms
+'DiracConicalRatio.dirac_benchmarks_strict_above_cone' does not depend on any axioms
+LEANCHECKER EXIT 0
+Ended UTC: 2026-12-29T16:51:08Z

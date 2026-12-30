@@ -1,0 +1,32 @@
+{
+  "title": "Sharp Conical Lower Bound for the Fundamental Eigenvalue Ratio of One-Dimensional Lorentz-Scalar Confining Dirac Operators",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/dirac-lorentz-scalar-conical-ratio-lower-bound",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We establish a universal sharp lower bound for the fundamental positive eigenvalue ratio E_2(S)/E_1(S) of one-dimensional Lorentz-scalar confining Dirac operators H_D(S) = -i sigma_2 d/dx + sigma_1 S(x) for all even, non-constant, confining convex scalar potentials S: R -> [0, infinity) with S(0) = 0. We prove E_2(S)/E_1(S) >= C_Dirac := E_2(|x|)/E_1(|x|) = 2.11722547195037358663..., with equality if and only if S(x) = c|x| for some c > 0. The proof avoids derivative-growth assumptions via compact Gaussian-decay inverse operators, AA* nodal reduction, exact spinor sign and single-crossing control on (0, infinity), and a dilation-virial homotopy U_t = S + t|x|. Core spinor single-crossing, virial-convexity, cone-rigidity, and rational audit theorems are formalized without sorry in standalone Lean 4.36.0, and C_Dirac plus strict non-conical benchmark separations are interval-certified by a zero-libm C99 solver and independently cross-checked at high precision.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Dirac operator",
+    "Lorentz-scalar potential",
+    "convex confinement",
+    "eigenvalue ratio",
+    "parabolic cylinder function",
+    "dilation virial identity",
+    "Lean 4"
+  ],
+  "language": "eng"
+}
