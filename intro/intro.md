@@ -31,7 +31,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 34L15, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25798679](https://doi.org/10.5281/zenodo.25798679). Preprint. CC BY 4.0.*
 
 # Relativistic confinement on a line {#sec.confinement}
 

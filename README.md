@@ -1,8 +1,10 @@
 # Sharp Conical Lower Bound for the Fundamental Eigenvalue Ratio of One-Dimensional Lorentz-Scalar Confining Dirac Operators
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798679.svg)](https://doi.org/10.5281/zenodo.25798679)
+
 Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25798679](https://doi.org/10.5281/zenodo.25798679). Preprint. CC BY 4.0.*
 
 Universal sharp lower bound for the fundamental positive eigenvalue ratio $E_2(S)/E_1(S)$ of one-dimensional Lorentz-scalar confining Dirac operators $H_D(S) = -i\sigma_2 \partial_x + \sigma_1 S(x)$ over all even, non-constant, confining convex scalar potentials $S : \mathbb{R} \to [0, \infty)$ with $S(0) = 0$, together with exact equality characterization $S(x) = c|x|$.
 
